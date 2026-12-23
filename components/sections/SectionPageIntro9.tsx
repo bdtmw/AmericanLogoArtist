@@ -54,6 +54,9 @@ export default function SectionPageIntro9() {
                   {"For video animation packages no refund request will be entertained after the designing of the storyboard."}
                 </li>
                 <li>
+                  {"Physical products are non-refundable. Once a physical product (for example printed or merchandise items) has been ordered, no refund will be entertained."}
+                </li>
+                <li>
                   {"All refund requests should be communicated to the support department. American Logo Artist, based on the violation of your user agreement reserves the right to approve/disapprove your request on an individual case to case basis."}
                 </li>
                 <li>
